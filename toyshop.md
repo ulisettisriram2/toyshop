@@ -1,7 +1,7 @@
 TOYS MENU
   - robots
-    - with remote
-    - without remote
+    - Humaniod protype with remote
+    - worker protype without remote
   - cars
     - police cars
     - jcb
