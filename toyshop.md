@@ -10,3 +10,5 @@ TOYS MENU
     - thar
     - jymny
     - harrior
+    - safari
+    - fortuner
