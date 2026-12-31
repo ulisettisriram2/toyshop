@@ -12,3 +12,4 @@ TOYS MENU
     - harrior
     - safari
     - fortuner
+    - compass
